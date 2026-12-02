@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kasalxona — O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="Shifokorlar ro‘yxati, bo‘limlar, tez yordam aloqa raqamlari va onlayn qabulga yozilish tizimi." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="kasalxona">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-body">
+              <div class="hero-kicker">01. Sog‘liqni saqlash markazi · 24/7 Qabul</div>
+              <h1 class="page-hero-title">Respublika Ko‘p Tarmoqli Zamonaviy Kasalxonasi</h1>
+              <p class="hero-subtitle" style="margin-bottom:22px;">
+                Tajribali shifokorlar ko‘rigiga onlayn navbat oling, tibbiy bo‘limlar va xizmatlar narxi bilan tanishing.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#qabul-formasi" class="btn btn-primary">Onlayn qabulga yozilish</a>
+                <a href="#shifokorlar" class="btn btn-secondary">Shifokorlar ro‘yxati</a>
+              </div>
+            </div>
+            <div class="page-hero-visual">
+              <img
+                src="/src/assets/images/hospital_modern_clinic_1796204127762.jpg"
+                alt="Zamonaviy kasalxona qabulxonasi"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <h2 class="section-heading" style="margin-bottom:16px;">Shoshilinch aloqa va tez yordam</h2>
+          <div class="emergency-strip" id="hospital-emergency-list"></div>
+
+          <h2 class="section-heading" style="margin-bottom:16px;margin-top:36px;">Tibbiy bo‘limlar</h2>
+          <div class="grid-3" id="hospital-departments-list"></div>
+
+          <div id="shifokorlar" style="margin-top:48px;">
+            <div class="section-header-row">
+              <div>
+                <h2 class="section-heading">Shifokorlar jamoasi</h2>
+                <p class="section-desc">Mutaxassislik bo‘yicha saralang va to‘g‘ridan-to‘g‘ri qabulga yoziling.</p>
+              </div>
+              <div class="segmented-tabs" id="doctor-specialty-tabs"></div>
+            </div>
+            <div class="grid-3" id="hospital-doctors-list"></div>
+          </div>
+
+          <div style="margin-top:48px;">
+            <h2 class="section-heading" style="margin-bottom:16px;">Tibbiy xizmatlar va narxlar</h2>
+            <div style="overflow-x:auto;">
+              <table class="services-table">
+                <thead>
+                  <tr>
+                    <th>Xizmat nomi</th>
+                    <th>Bo‘lim</th>
+                    <th>Davomiyligi</th>
+                    <th>Narxi</th>
+                  </tr>
+                </thead>
+                <tbody id="hospital-services-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="qabul-formasi" style="margin-top:48px;">
+            <div class="grid-2">
+              <div class="surface-card">
+                <h2 class="section-heading" style="font-size:1.5rem;margin-bottom:6px;">Onlayn qabulga yozilish</h2>
+                <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:20px;">Ma’lumotlaringizni kiriting — sizga elektron navbat taloni biriktiriladi.</p>
+                <form id="appointment-booking-form" style="display:flex;flex-direction:column;gap:14px;">
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="patient-name">Bemor ism-sharifi</label>
+                      <input type="text" id="patient-name" name="patientName" class="form-control" placeholder="Masalan: Jasur Alimov" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="patient-phone">Telefon raqami</label>
+                      <input type="tel" id="patient-phone" name="phone" class="form-control" placeholder="+998 90 123 45 67" required />
+                    </div>
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="booking-department">Bo‘lim</label>
+                      <select id="booking-department" name="department" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="booking-doctor">Shifokor</label>
+                      <select id="booking-doctor" name="doctor" class="form-control"></select>
+                    </div>
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-group">
+                      <label class="form-label" for="booking-date">Qabul sanasi</label>
+                      <input type="date" id="booking-date" name="date" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="booking-time">Qulay vaqt</label>
+                      <select id="booking-time" name="time" class="form-control">
+                        <option value="09:00">09:00</option>
+                        <option value="10:30">10:30</option>
+                        <option value="12:00">12:00</option>
+                        <option value="14:30">14:30</option>
+                        <option value="16:00">16:00</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="booking-note">Shikoyat yoki izoh (ixtiyoriy)</label>
+                    <textarea id="booking-note" name="note" class="form-control" placeholder="Qisqacha belgilarni yozing..."></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Qabulni tasdiqlash</button>
+                </form>
+                <div id="appointment-feedback"></div>
+              </div>
+
+              <div class="surface-card">
+                <h3 style="font-size:1.125rem;font-weight:700;margin-bottom:6px;">Sizning navbat talonlaringiz</h3>
+                <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:18px;">Yozilgan qabullar brauzeringiz xotirasida saqlanadi.</p>
+                <div id="saved-appointments-list"></div>
+                <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border-hairline);font-size:0.875rem;color:var(--text-secondary);">
+                  <strong>Manzil:</strong> Toshkent sh., Mirzo Ulug‘bek tumani, Shifokorlar ko‘chasi, 14-uy<br />
+                  <strong>Ish vaqti:</strong> Dushanba – Shanba 08:00 – 20:00 · Tez yordam 24/7
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/kasalxona.js"></script>
+  </body>
+</html>

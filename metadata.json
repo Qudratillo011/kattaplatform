@@ -1,0 +1,6 @@
+{
+  "name": "O‘zbekiston Super Platformasi",
+  "description": "Kasalxona, apteka, elektron avto-auksion, parfyumeriya, kiyim do‘konlari, avtoelon, ijara kvartiralar va maktab vebsaytlarini birlashtirgan yagona O‘zbekiston raqamli platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

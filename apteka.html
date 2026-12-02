@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apteka — O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="Onlayn dorixona: dorilar katalogi, qidiruv, tarkib ma’lumotlari, savat va tezkor buyurtma." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="apteka">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card no-media">
+            <div class="page-hero-body">
+              <div class="hero-kicker">02. Onlayn Dorixona · Sertifikatlangan vositalar</div>
+              <h1 class="page-hero-title">Apteka — Dorilar va Vitaminlar Katalogi</h1>
+              <p class="hero-subtitle" style="margin-bottom:0;">
+                Kerakli dori vositasini nomi yoki toifasi bo‘yicha toping, yo‘riqnomasini ko‘ring va 45 daqiqa ichida uyingizga buyurtma qiling.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="segmented-tabs" id="pharmacy-category-tabs"></div>
+            <div class="search-input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input type="search" id="pharmacy-search" class="form-control" placeholder="Dori nomi yoki ishlab chiqaruvchi..." aria-label="Dori qidirish" />
+            </div>
+          </div>
+
+          <div class="grid-3" id="pharmacy-grid"></div>
+
+          <div class="surface-card" style="margin-top:44px;">
+            <h2 class="section-heading" style="font-size:1.5rem;margin-bottom:6px;">Tezkor buyurtma shakli</h2>
+            <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:20px;">Bitta dorini savatsiz darhol buyurtma qilish uchun quyidagi formani to‘ldiring.</p>
+            <form id="pharmacy-quick-order-form" style="display:flex;flex-direction:column;gap:14px;">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="quick-order-med">Dori vositasi</label>
+                  <select id="quick-order-med" name="medId" class="form-control"></select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="quick-order-qty">Miqdori (qadoq)</label>
+                  <input type="number" id="quick-order-qty" name="qty" class="form-control" min="1" max="20" value="1" required />
+                </div>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="quick-order-name">Buyurtmachi ismi</label>
+                  <input type="text" id="quick-order-name" name="name" class="form-control" placeholder="Ism va familiya" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="quick-order-phone">Telefon raqami</label>
+                  <input type="tel" id="quick-order-phone" name="phone" class="form-control" placeholder="+998 90 123 45 67" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="quick-order-addr">Yetkazib berish manzili</label>
+                <input type="text" id="quick-order-addr" name="address" class="form-control" placeholder="Shahar, tuman, ko‘cha va uy raqami" required />
+              </div>
+              <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Tezkor buyurtma berish</button>
+            </form>
+            <div id="pharmacy-order-feedback"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/apteka.js"></script>
+  </body>
+</html>

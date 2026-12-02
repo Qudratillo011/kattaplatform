@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avtoelon — O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="O‘zbekiston avtomobil bozori: yengil mashinalar e’lonlari, yili va yurgan masofasi bo‘yicha qidiruv, sotuvchi bilan aloqa." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="avtoelon">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-body">
+              <div class="hero-kicker">07. Avtoelon · Tekshirilgan Avtomobillar</div>
+              <h1 class="page-hero-title">O‘zbekiston Avtomobil E’lonlari</h1>
+              <p class="hero-subtitle" style="margin-bottom:0;">
+                Chevrolet, BYD, Kia va Hyundai avtomobillarining dolzarb narxlari, texnik ko‘rsatkichlari va bevosita egasidan aloqa.
+              </p>
+            </div>
+            <div class="page-hero-visual">
+              <img
+                src="/src/assets/images/modern_sedan_showroom_1796204127622.jpg"
+                alt="Avtosalon ichidagi zamonaviy sedan"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="search-input-wrap" style="min-width:220px;max-width:320px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input type="search" id="car-search-input" class="form-control" placeholder="Marka yoki model (Malibu, BYD)..." aria-label="Avtomobil qidirish" />
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <select id="car-city-filter" class="form-control" style="width:auto;min-width:150px;" aria-label="Shahar">
+                <option value="all">Barcha shaharlar</option>
+                <option value="Toshkent">Toshkent</option>
+                <option value="Samarqand">Samarqand</option>
+                <option value="Farg‘ona">Farg‘ona</option>
+                <option value="Buxoro">Buxoro</option>
+              </select>
+              <select id="car-year-filter" class="form-control" style="width:auto;min-width:140px;" aria-label="Yili">
+                <option value="0">Barcha yillar</option>
+                <option value="2022">2022 yildan</option>
+                <option value="2023">2023 yildan</option>
+                <option value="2024">2024 yil</option>
+              </select>
+              <select id="car-price-filter" class="form-control" style="width:auto;min-width:170px;" aria-label="Maksimal narx">
+                <option value="0">Narx: Barchasi</option>
+                <option value="250000000">250 mln so‘mgacha</option>
+                <option value="400000000">400 mln so‘mgacha</option>
+                <option value="500000000">500 mln so‘mgacha</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-3" id="cars-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/avtoelon.js"></script>
+  </body>
+</html>

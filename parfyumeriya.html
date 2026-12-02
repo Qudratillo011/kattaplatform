@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parfyumeriya — O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="Erkaklar, ayollar va uniseks atirlar do‘koni: original kompozitsiyalar, notalar tavsifi va savat." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="parfyumeriya">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-body">
+              <div class="hero-kicker">04. Parfyumeriya Uyi · Original Atirlar</div>
+              <h1 class="page-hero-title serif">Sharqona Ud va Nafis Atirlar To‘plami</h1>
+              <p class="hero-subtitle" style="margin-bottom:0;">
+                Erkaklar, ayollar va uniseks atirlarning sara kolleksiyasi. Har bir atirning yuqori, o‘rta va asos notalari bilan tanishing.
+              </p>
+            </div>
+            <div class="page-hero-visual">
+              <img
+                src="/src/assets/images/luxury_perfume_oud_1796204127678.jpg"
+                alt="Parfyumeriya shishalari to‘plami"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="segmented-tabs" id="shop-filter-tabs"></div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;flex:1;justify-content:flex-end;">
+              <select id="shop-sort-select" class="form-control" style="width:auto;min-width:170px;" aria-label="Saralash">
+                <option value="default">Tavsiya etilgan</option>
+                <option value="price-asc">Arzonroq avval</option>
+                <option value="price-desc">Qimmatroq avval</option>
+              </select>
+              <div class="search-input-wrap" style="min-width:210px;max-width:280px;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input type="search" id="shop-search-input" class="form-control" placeholder="Atir yoki brend nomi..." aria-label="Atir qidirish" />
+              </div>
+            </div>
+          </div>
+
+          <div class="grid-3" id="shop-products-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/shop.js"></script>
+  </body>
+</html>

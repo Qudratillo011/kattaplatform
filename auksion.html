@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elektron Auksion — Avto Nomer Tanlash | O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="O‘zbekiston avtomobil davlat raqamlari elektron auksioni: qidirish, hudud tanlash va jonli narx taklif qilish." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="auksion">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card no-media">
+            <div class="page-hero-body">
+              <div class="hero-kicker">03. Elektron Auksion · Avtoraqam savdo tizimi</div>
+              <h1 class="page-hero-title">Chiroyli Avto Nomerlar Onlayn Auksioni</h1>
+              <p class="hero-subtitle" style="margin-bottom:0;">
+                Hudud kodi va toifalar bo‘yicha chiroyli davlat raqamlarini qidiring, savdo jarayonini kuzating va o‘z narx taklifingizni bering.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <h2 class="section-heading" style="margin-bottom:16px;">Jonli savdo maydoni</h2>
+          <div class="auction-bid-panel" id="auction-bid-workbench"></div>
+
+          <div style="margin-top:44px;">
+            <div class="section-header-row">
+              <div>
+                <h2 class="section-heading">Mavjud davlat raqamlari ro‘yxati</h2>
+                <p class="section-desc">Istalgan raqamni tanlab, yuqoridagi savdo maydonida narx taklif qiling.</p>
+              </div>
+            </div>
+
+            <div class="filter-bar">
+              <div class="segmented-tabs" id="auction-tier-tabs"></div>
+              <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;flex:1;justify-content:flex-end;">
+                <select id="auction-region-filter" class="form-control" style="width:auto;min-width:190px;" aria-label="Hudud kodi">
+                  <option value="all">Barcha hududlar</option>
+                  <option value="01">01 — Toshkent shahri</option>
+                  <option value="10">10 — Toshkent viloyati</option>
+                  <option value="30">30 — Samarqand</option>
+                  <option value="40">40 — Farg‘ona</option>
+                  <option value="60">60 — Andijon</option>
+                  <option value="80">80 — Buxoro</option>
+                </select>
+                <div class="search-input-wrap" style="min-width:210px;max-width:280px;">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  <input type="search" id="auction-search-input" class="form-control" placeholder="Masalan: 777 yoki Z" aria-label="Raqam qidirish" />
+                </div>
+              </div>
+            </div>
+
+            <div class="grid-4" id="auction-plates-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/auksion.js"></script>
+  </body>
+</html>

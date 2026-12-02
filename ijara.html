@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ijara Kvartiralar Platformasi — O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="Toshkent, Samarqand, Buxoro va Farg‘onada kvartira ijarasi: shahar, xona soni va narx bo‘yicha qidiruv." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="ijara">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card">
+            <div class="page-hero-body">
+              <div class="hero-kicker">08. Ko‘chmas Mulk · Vositachisiz Ijara</div>
+              <h1 class="page-hero-title">Ijara Kvartiralar Platformasi</h1>
+              <p class="hero-subtitle" style="margin-bottom:0;">
+                Shahar, xona soni va oylik to‘lov bo‘yicha qulay kvartiralarni toping hamda to‘g‘ridan-to‘g‘ri uy egasi bilan bog‘laning.
+              </p>
+            </div>
+            <div class="page-hero-visual">
+              <img
+                src="/src/assets/images/tashkent_apartment_interior_1796204129120.jpg"
+                alt="Yorug‘ zamonaviy kvartira interyeri"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="search-input-wrap" style="min-width:220px;max-width:320px;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input type="search" id="apt-search-input" class="form-control" placeholder="Tuman, metro yoki qulaylik..." aria-label="Kvartira qidirish" />
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <select id="apt-city-filter" class="form-control" style="width:auto;min-width:150px;" aria-label="Shahar">
+                <option value="all">Barcha shaharlar</option>
+                <option value="Toshkent">Toshkent</option>
+                <option value="Samarqand">Samarqand</option>
+                <option value="Buxoro">Buxoro</option>
+                <option value="Farg‘ona">Farg‘ona</option>
+              </select>
+              <select id="apt-rooms-filter" class="form-control" style="width:auto;min-width:140px;" aria-label="Xona soni">
+                <option value="all">Xonalar: Barchasi</option>
+                <option value="1">1 xonali</option>
+                <option value="2">2 xonali</option>
+                <option value="3">3 xonali</option>
+                <option value="4+">4+ xonali</option>
+              </select>
+              <select id="apt-price-filter" class="form-control" style="width:auto;min-width:180px;" aria-label="Oylik ijara narxi">
+                <option value="0">Narx: Barchasi</option>
+                <option value="5000000">5 mln so‘mgacha</option>
+                <option value="8000000">8 mln so‘mgacha</option>
+                <option value="12000000">12 mln so‘mgacha</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-3" id="apartments-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/ijara.js"></script>
+  </body>
+</html>

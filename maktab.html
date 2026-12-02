@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maktab Vebsaytlari — O‘zbekiston Super Platformasi</title>
+    <meta name="description" content="O‘quvchilar uchun shaxsiy maktab sahifasi yaratish konstruktori, jonli shablon ko‘rinishi va tayyor namunalar." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body data-theme="maktab">
+    <div id="site-header-slot"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-card no-media">
+            <div class="page-hero-body">
+              <div class="hero-kicker">09. Ta’lim va Ijod · O‘quvchilar Portali</div>
+              <h1 class="page-hero-title">Maktab Vebsaytlari Konstruktori</h1>
+              <p class="hero-subtitle" style="margin-bottom:0;">
+                O‘z shaxsiy maktab sahifangizni bir necha daqiqada yarating, dizayn shablonini tanlang va boshqa o‘quvchilarning namunaviy sahifalarini ko‘rib chiqing.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="container">
+          <div class="school-builder-grid">
+            <div class="surface-card">
+              <h2 class="section-heading" style="font-size:1.375rem;margin-bottom:6px;">Shaxsiy sahifa yaratish</h2>
+              <p style="font-size:0.875rem;color:var(--text-secondary);margin-bottom:18px;">Maydonlarni to‘ldiring — o‘ng tomonda sahifangiz jonli tarzda yangilanadi.</p>
+              <form id="school-creator-form" style="display:flex;flex-direction:column;gap:14px;">
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label class="form-label" for="sch-student-name">O‘quvchi ism-sharifi</label>
+                    <input type="text" id="sch-student-name" name="studentName" class="form-control" value="Dilshodbek Umarov" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-grade">Sinf</label>
+                    <input type="text" id="sch-grade" name="grade" class="form-control" value="10-A sinf" required />
+                  </div>
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label class="form-label" for="sch-school-name">Maktab nomi</label>
+                    <input type="text" id="sch-school-name" name="schoolName" class="form-control" value="Toshkent shahar 110-sonli maktab" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-template">Sahifa shabloni</label>
+                    <select id="sch-template" name="template" class="form-control">
+                      <option value="akademik">Akademik (Ko‘k)</option>
+                      <option value="zamonaviy">Zamonaviy (Zumrad)</option>
+                      <option value="ijodiy">Ijodiy (Issiq)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="sch-motto">Shaxsiy shior</label>
+                  <input type="text" id="sch-motto" name="motto" class="form-control" value="Har kuni yangi bilim sari intilish" required />
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label class="form-label" for="sch-subjects">Sevimli fanlar</label>
+                    <input type="text" id="sch-subjects" name="subjects" class="form-control" value="Matematika, Ingliz tili, Dasturlash" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="sch-achievements">Yutuqlar</label>
+                    <input type="text" id="sch-achievements" name="achievements" class="form-control" value="Viloyat olimpiadasi sovrindori" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="sch-bio">O‘zingiz haqingizda</label>
+                  <textarea id="sch-bio" name="bio" class="form-control" required>Men veb-texnologiyalar va sun’iy intellekt asoslarini o‘rganaman hamda maktab loyihalarida faol qatnashaman.</textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Sahifani saqlash va chop etish</button>
+              </form>
+              <div id="school-creator-feedback"></div>
+            </div>
+
+            <div>
+              <h3 style="font-size:1.125rem;font-weight:700;margin-bottom:12px;">Jonli shablon ko‘rinishi</h3>
+              <div id="school-live-preview"></div>
+            </div>
+          </div>
+
+          <div style="margin-top:48px;">
+            <h2 class="section-heading" style="margin-bottom:6px;">O‘quvchilar yaratgan namunaviy sahifalar</h2>
+            <p class="section-desc" style="margin-bottom:22px;">Istalgan sahifani ochib to‘liq ko‘rinishda tomosha qiling.</p>
+            <div class="grid-3" id="school-samples-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-slot"></div>
+    <script type="module" src="/assets/js/pages/maktab.js"></script>
+  </body>
+</html>
